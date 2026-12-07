@@ -20,8 +20,4 @@ A research paper by my students has been accepted for **oral presentation** at t
 
 ICECE 2026 received a total of 1,118 submissions this year. Following the review process, the paper was selected for oral presentation.
 
-Registered and presented papers will be included in the conference proceedings and submitted to IEEE Xplore, subject to IEEE publication requirements and policies.
-
 More information about the conference can be found on the [ICECE 2026 website](https://icece.org.bd/2026/).
-
-Congratulations to the authors on this achievement. I wish them the best for their conference presentation and future research.
