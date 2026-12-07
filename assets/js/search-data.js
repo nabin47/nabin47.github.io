@@ -106,6 +106,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_5/";
+            },},{id: "news-student-research-paper-accepted-at-icece-2026",
+          title: 'Student Research Paper Accepted at ICECE 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_6/";
+            },},{id: "news-student-research-paper-accepted-at-ieee-iccit-2026",
+          title: 'Student Research Paper Accepted at IEEE ICCIT 2026',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_7/";
             },},{id: "teachings-artificial-intelligence-and-expert-systems",
           title: 'Artificial Intelligence and Expert Systems',
           description: "This course introduces the fundamental concepts, techniques, and applications of Artificial Intelligence (AI) with a strong emphasis on expert systems. Topics include intelligent agents, problem-solving and search, knowledge representation and reasoning, probabilistic reasoning, machine learning techniques (including neural networks), and uncertainty handling. Throughout the course, students will explore how each AI technique contributes to the design, reasoning, and decision-making capabilities of expert systems. Ethical, social, and practical implications of AI-based expert systems are also discussed.",
