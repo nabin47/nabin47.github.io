@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Student Research Paper Accepted at IEEE ICCIT 2026
-date: 2026-12-07 20:30:00+0600
+date: 2026-12-07 15:00:00+0600
 inline: false
 related_posts: false
 ---

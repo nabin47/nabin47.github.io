@@ -13,7 +13,7 @@
   crossorigin="anonymous"
 ></script>
 
-{% if site.enable_masonry %}
+{% if site.enable_masonry and content contains 'grid-item' %}
   <!-- Masonry & imagesLoaded -->
   <script
     defer
@@ -188,14 +188,25 @@
 <script defer src="{{ '/assets/js/jupyter_new_tab.js' | relative_url | bust_file_cache }}"></script>
 
 <!-- Badges -->
-{% if site.enable_publication_badges.altmetric %}
+{% if site.enable_publication_badges.altmetric and content contains 'altmetric-embed' %}
   <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script>
 {% endif %}
-{% if site.enable_publication_badges.dimensions %}
+{% if site.enable_publication_badges.dimensions and content contains '__dimensions_badge_embed__' %}
   <script async src="https://badge.dimensions.ai/badge.js"></script>
 {% endif %}
 
+{% comment %}
+  MathJax is large: load it only on pages with math. Kramdown renders $$...$$ as \(...\) or \[...\];
+  set `math: true` in a page's front matter to force it.
+{% endcomment %}
 {% if site.enable_math %}
+  {% if page.math or page.pseudocode or content contains '\(' or content contains '\[' %}
+    {% assign load_mathjax = true %}
+  {% else %}
+    {% assign load_mathjax = false %}
+  {% endif %}
+{% endif %}
+{% if load_mathjax %}
   <!-- MathJax -->
   <script
     defer
