@@ -17,5 +17,3 @@ A research paper by my students has been accepted for **oral presentation** at t
 **Presentation Mode:** Oral Presentation
 
 IEEE ICCIT 2026 received a total of 3,574 submissions this year. The paper successfully passed the double-blind peer-review process and was selected for oral presentation.
-
-Registered and presented papers will be included in the IEEE ICCIT 2026 proceedings and submitted to IEEE Xplore, subject to IEEE publication requirements and policies.
